@@ -1,0 +1,278 @@
+.travel-page {
+  min-height: 2856px;
+  opacity: 0;
+}
+
+.travel-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.travel-canvas {
+  position: relative;
+  width: 1920px;
+  height: 2856px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.site-header,
+.tour,
+.dress-code,
+.site-footer {
+  display: contents;
+}
+
+.decor,
+.site-header__logo,
+.main-nav__link,
+.tour__title-image,
+.tour__intro,
+.tour__card,
+.section-heading,
+.tour__contacts,
+.dress-code__title-image,
+.dress-code__text,
+.dress-code__figure,
+.back-button,
+.site-footer__wave,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.decor--top-line {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 12px;
+}
+
+.decor--left {
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 119px;
+}
+
+.decor--right {
+  top: 0;
+  left: 1720px;
+  width: 200px;
+  height: 118px;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.tour__title-image {
+  top: 246px;
+  left: 140px;
+  width: 750px;
+  height: 69px;
+}
+
+.tour__intro {
+  top: 339px;
+  left: 140px;
+  width: 600px;
+}
+
+.tour__card--people {
+  top: 460px;
+  left: 140px;
+  width: 341px;
+  height: 331px;
+}
+
+.tour__card--clock {
+  top: 455px;
+  left: 789px;
+  width: 341px;
+  height: 331px;
+}
+
+.tour__card--ticket {
+  top: 460px;
+  left: 1438px;
+  width: 341px;
+  height: 331px;
+}
+
+.tour__contacts-title {
+  top: 828px;
+  left: 140px;
+}
+
+.tour__contacts {
+  top: 881px;
+  left: 140px;
+  width: 600px;
+}
+
+.dress-code__title-image {
+  top: 997px;
+  left: 439px;
+  width: 1043px;
+  height: 69px;
+}
+
+.dress-code__choice {
+  top: 1100px;
+  left: 834px;
+  width: 252px;
+  height: 97px;
+  text-align: center;
+}
+
+.dress-code__heading--female {
+  top: 1145px;
+  left: 323px;
+}
+
+.dress-code__heading--male {
+  top: 1145px;
+  left: 950px;
+}
+
+.dress-code__text--female {
+  top: 1214px;
+  left: 323px;
+  width: 647px;
+}
+
+.dress-code__text--male {
+  top: 1214px;
+  left: 950px;
+  width: 647px;
+}
+
+.dress-code__figure--female {
+  top: 1100px;
+  left: 424px;
+  width: 509px;
+  height: 904px;
+  z-index: 2;
+}
+
+.dress-code__figure--male {
+  top: 1174px;
+  left: 1160px;
+  width: 336px;
+  height: 881px;
+  z-index: 2;
+}
+
+.back-button--left {
+  top: 1914px;
+  left: 323px;
+}
+
+.back-button--right {
+  top: 1914px;
+  left: 1460px;
+}
+
+.site-footer__wave {
+  top: 2061px;
+  left: 0;
+  width: 1920px;
+  height: 168px;
+}
+
+.site-footer__panel {
+  top: 2216px;
+  left: -1px;
+  width: 1921px;
+  height: 640px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 2280px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 2261px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  border-radius: 16px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 2682px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 2682px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 2682px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 2682px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 2682px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 2573px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 2576px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}

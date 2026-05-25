@@ -1,0 +1,307 @@
+.site-page {
+  min-height: 5146px;
+  opacity: 0;
+}
+
+.site-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.page-canvas {
+  position: relative;
+  width: 1920px;
+  height: 5146px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.hero,
+.site-header,
+.greeting,
+.news,
+.events,
+.site-footer {
+  display: contents;
+}
+
+.hero__orange-band,
+.hero__background,
+.hero__pattern-band,
+.hero__title-frame,
+.hero__bottom,
+.hero__title,
+.hero__subtitle,
+.site-header__logo,
+.main-nav__link,
+.greeting__background,
+.greeting__name,
+.greeting__quote,
+.news__title-image,
+.news__heading,
+.news__text,
+.news__graphic,
+.news__arrow,
+.events__title-image,
+.events__photo-label,
+.event-date__part,
+.events__timeline,
+.site-footer__top,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.hero__orange-band {
+  top: 770px;
+  left: 0;
+  width: 1920px;
+  height: 280px;
+  background: var(--accent-orange);
+}
+
+.hero__background {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1438px;
+}
+
+.hero__pattern-band {
+  top: 882px;
+  left: 0;
+  width: 1920px;
+  height: 706px;
+}
+
+.hero__title-frame {
+  top: 105px;
+  left: 408px;
+  width: 1105px;
+  height: 1345px;
+}
+
+.hero__bottom {
+  top: 1351px;
+  left: 0;
+  width: 1920px;
+  height: 238px;
+}
+
+.hero__title {
+  top: 298px;
+  left: 665px;
+  width: 575px;
+  height: 185px;
+}
+
+.hero__subtitle {
+  top: 498px;
+  left: 646px;
+  width: 628px;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.site-header__logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.greeting__background {
+  top: 1484px;
+  left: 0;
+  width: 1920px;
+  height: 1137px;
+}
+
+.greeting__name {
+  top: 1823px;
+  left: 970px;
+}
+
+.greeting__quote {
+  top: 1900px;
+  left: 970px;
+  width: 822px;
+}
+
+.news__title-image {
+  top: 2592px;
+  left: 0;
+  width: 1100px;
+  height: 127px;
+}
+
+.news__heading {
+  top: 2777px;
+  left: 140px;
+  width: 560px;
+}
+
+.news__text {
+  top: 2924px;
+  left: 140px;
+  width: 851px;
+}
+
+.news__graphic {
+  top: 2500px;
+  left: 1100px;
+  width: 1100px;
+  height: 1004px;
+}
+
+.news__arrow--prev {
+  top: 3391px;
+  left: 120px;
+}
+
+.news__arrow--next {
+  top: 3391px;
+  left: 307px;
+}
+
+.events__title-image {
+  top: 3801px;
+  left: 595px;
+  width: 731px;
+  height: 132px;
+}
+
+.events__photo-label {
+  top: 3963px;
+  left: 920px;
+  width: 80px;
+  height: 38px;
+}
+
+.event-date__part--day {
+  top: 4020px;
+  left: 819px;
+  width: 51px;
+}
+
+.event-date__part--month {
+  top: 4018px;
+  left: 892px;
+  width: 135px;
+}
+
+.event-date__part--year {
+  top: 4016px;
+  left: 1038px;
+  width: 93px;
+}
+
+.events__timeline {
+  top: 4137px;
+  left: 159px;
+  width: 1602px;
+  height: 141px;
+}
+
+.site-footer__top {
+  top: 4265px;
+  left: 0;
+  width: 1920px;
+  height: 370px;
+}
+
+.site-footer__panel {
+  top: 4506px;
+  left: -1px;
+  width: 1921px;
+  height: 640px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 4570px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 4551px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  border-radius: 16px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 4972px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 4972px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 4972px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 4972px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 4972px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 4863px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 4866px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}

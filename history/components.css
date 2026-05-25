@@ -1,0 +1,130 @@
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.main-nav__link,
+.footer-nav__link {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.55;
+  transition:
+    color 0.2s ease-in-out,
+    opacity 0.2s ease-in-out;
+}
+
+.main-nav__link:hover,
+.footer-nav__link:hover,
+.site-header__logo:hover,
+.social-link:hover {
+  opacity: 0.68;
+}
+
+.site-header__logo,
+.social-link {
+  display: block;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.site-header__logo img,
+.social-link img {
+  width: 100%;
+  height: 100%;
+}
+
+.timeline-line--animated {
+  transform: scaleY(var(--timeline-progress, 0));
+  transform-origin: center top;
+  will-change: transform;
+}
+
+[data-timeline-item] {
+  opacity: 0;
+  transition:
+    opacity 0.42s ease-in-out,
+    transform 0.42s ease-in-out;
+  will-change: opacity, transform;
+}
+
+[data-timeline-item].is-visible {
+  opacity: 1;
+}
+
+.timeline-event__dot[data-timeline-item] {
+  transform: scale(0.42);
+  transform-origin: center center;
+}
+
+.timeline-event__dot[data-timeline-item].is-visible {
+  transform: scale(1);
+}
+
+.timeline-event__year[data-timeline-item],
+.timeline-event__text[data-timeline-item],
+.timeline-event__image[data-timeline-item] {
+  transform: translateY(22px);
+}
+
+.timeline-event__year[data-timeline-item].is-visible,
+.timeline-event__text[data-timeline-item].is-visible,
+.timeline-event__image[data-timeline-item].is-visible {
+  transform: translateY(0);
+}
+
+.timeline-event__year,
+.timeline-event__text {
+  margin: 0;
+  color: var(--ink);
+}
+
+.timeline-event__year {
+  width: max-content;
+  white-space: nowrap;
+  font-family: "Mihey-v1_0", Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.timeline-event__text {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.history-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 61px;
+  border-radius: 23px;
+  color: #ffffff;
+  background: var(--button-bg);
+  font-family: "Mihey-v1_0", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  transition:
+    background-color 0.2s ease-in-out,
+    color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+}
+
+.history-button:hover {
+  color: #e7bb8c;
+  background: var(--button-hover);
+}

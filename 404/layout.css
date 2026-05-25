@@ -1,0 +1,95 @@
+.not-found-page {
+  min-height: 1080px;
+  opacity: 0;
+}
+
+.not-found-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.not-found-canvas {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.site-header,
+.not-found,
+.not-found-footer {
+  display: contents;
+}
+
+.not-found__background,
+.site-header__logo,
+.main-nav__link,
+.not-found__title-image,
+.not-found__home-link,
+.not-found-footer__wave {
+  position: absolute;
+  z-index: 3;
+}
+
+.not-found__background {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.not-found__title-image {
+  top: 278px;
+  left: 606px;
+  width: 709px;
+  height: 497px;
+}
+
+.not-found__home-link {
+  top: 709px;
+  left: 646px;
+  width: 628px;
+}
+
+.not-found-footer__wave {
+  top: 912px;
+  left: 0;
+  width: 1920px;
+  height: 168px;
+}

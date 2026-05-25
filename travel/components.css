@@ -1,0 +1,183 @@
+.main-nav__link,
+.footer-nav__link {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.55;
+  transition:
+    color 0.2s ease-in-out,
+    opacity 0.2s ease-in-out;
+}
+
+.main-nav__link:hover,
+.footer-nav__link:hover,
+.site-header__logo:hover,
+.social-link:hover {
+  opacity: 0.68;
+}
+
+.site-header__logo,
+.social-link {
+  display: block;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.site-header__logo img,
+.social-link img {
+  width: 100%;
+  height: 100%;
+}
+
+.section-heading,
+.tour__intro,
+.tour__contacts,
+.dress-code__text {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.section-heading {
+  font-family: "Mihey-v1_0", Arial, sans-serif;
+  font-size: 40px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.tour__intro,
+.tour__contacts,
+.dress-code__text {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.tour__contacts a {
+  color: inherit;
+}
+
+.tour__card {
+  cursor: pointer;
+  transition:
+    transform 0.2s ease-in-out;
+}
+
+.gender-rules {
+  --gender-transition-duration: 0.28s;
+  --gender-transition-easing: ease-in-out;
+}
+
+.dress-code__choice,
+.dress-code__heading,
+.dress-code__text,
+.dress-code__figure,
+.back-button {
+  transition:
+    opacity var(--gender-transition-duration) var(--gender-transition-easing),
+    visibility var(--gender-transition-duration) var(--gender-transition-easing),
+    transform var(--gender-transition-duration) var(--gender-transition-easing);
+}
+
+.dress-code__figure {
+  cursor: pointer;
+  transform-origin: center center;
+}
+
+.dress-code__figure:hover,
+.dress-code__figure:focus-visible {
+  transform: scale(0.96);
+}
+
+.dress-code__heading,
+.dress-code__text,
+.back-button {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dress-code__heading,
+.dress-code__text {
+  transform: translateY(14px);
+}
+
+.back-button {
+  transform: translateY(10px);
+}
+
+.gender-rules--male-selected .dress-code__choice,
+.gender-rules--female-selected .dress-code__choice,
+.gender-rules--male-selected .dress-code__figure--female,
+.gender-rules--female-selected .dress-code__figure--male {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.gender-rules--male-selected .dress-code__figure--male,
+.gender-rules--female-selected .dress-code__figure--female {
+  cursor: default;
+}
+
+.gender-rules--male-selected .dress-code__figure--male:hover,
+.gender-rules--male-selected .dress-code__figure--male:focus-visible,
+.gender-rules--female-selected .dress-code__figure--female:hover,
+.gender-rules--female-selected .dress-code__figure--female:focus-visible {
+  transform: none;
+}
+
+.gender-rules--male-selected .dress-code__heading--male,
+.gender-rules--male-selected .dress-code__text--male,
+.gender-rules--male-selected .back-button--left,
+.gender-rules--female-selected .dress-code__heading--female,
+.gender-rules--female-selected .dress-code__text--female,
+.gender-rules--female-selected .back-button--right {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.dress-code__heading--male,
+.dress-code__text--male {
+  left: 323px;
+}
+
+.dress-code__heading--female,
+.dress-code__text--female {
+  left: 950px;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  width: 142px;
+  height: 61px;
+  border-radius: 23px;
+  color: #ffffff;
+  background: var(--button-bg);
+  font-family: "Mihey-v1_0", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease-in-out,
+    color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out,
+    opacity var(--gender-transition-duration) var(--gender-transition-easing),
+    visibility var(--gender-transition-duration) var(--gender-transition-easing),
+    transform var(--gender-transition-duration) var(--gender-transition-easing);
+}
+
+.back-button:hover {
+  color: #e7bb8c;
+  background: var(--button-hover);
+}

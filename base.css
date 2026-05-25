@@ -1,0 +1,67 @@
+:root {
+  --page-bg: #e8e3d9;
+  --ink: #000000;
+  --panel-gray: #969696;
+  --deep-blue: #1b3a4e;
+  --accent-orange: #d39049;
+  --footer-placeholder: #c7c7c7;
+  --button-bg: #385054;
+  --button-hover: #b64c34;
+}
+
+@font-face {
+  font-family: "Mihey-v1_0";
+  src: url("../../Mihey-v1_0.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page-bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 1920px;
+  margin: 0;
+  overflow-x: auto;
+  color: var(--ink);
+  background: var(--page-bg);
+  font-family: Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+.site-footer__placeholder {
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

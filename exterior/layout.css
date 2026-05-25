@@ -1,0 +1,220 @@
+.site-page {
+  min-height: 1627px;
+  opacity: 0;
+}
+
+.site-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.hero {
+  min-height: 1627px;
+  background: var(--page-bg);
+}
+
+.hero__canvas {
+  position: relative;
+  width: 1920px;
+  height: 1627px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.site-header,
+.intro,
+.site-footer {
+  display: contents;
+}
+
+.decor,
+.main-nav__link,
+.intro__media,
+.intro__title,
+.intro__text,
+.facts__label,
+.facts__value,
+.feature-button,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.decor--left {
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 119px;
+}
+
+.decor--right {
+  top: 0;
+  left: 1720px;
+  width: 200px;
+  height: 118px;
+}
+
+.decor--line {
+  top: 0;
+  left: 146px;
+  width: 1629px;
+  height: 11px;
+}
+
+.decor--minaret {
+  top: -3px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.intro__media {
+  top: 200px;
+  left: 200px;
+  width: 800px;
+  height: 770px;
+}
+
+.intro__title {
+  top: 200px;
+  left: 1135px;
+  width: 475px;
+  height: 69px;
+}
+
+.intro__text {
+  top: 294px;
+  left: 1135px;
+  width: 628px;
+  margin: 0;
+}
+
+.facts__label--capacity {
+  top: 472px;
+  left: 1135px;
+}
+
+.facts__value--capacity {
+  top: 480px;
+  left: 1393px;
+}
+
+.facts__label--size {
+  top: 529px;
+  left: 1135px;
+}
+
+.facts__value--size {
+  top: 532px;
+  left: 1300px;
+}
+
+.feature-button--dome {
+  top: 586px;
+  left: 1135px;
+  width: 150px;
+}
+
+.feature-button--portal {
+  top: 661px;
+  left: 1135px;
+  width: 172px;
+}
+
+.feature-button--minarets {
+  top: 736px;
+  left: 1135px;
+  width: 220px;
+}
+
+.site-footer__panel {
+  top: 1068px;
+  left: -1px;
+  width: 1921px;
+  height: 559px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 1132px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 1113px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  border-radius: 16px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 1534px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 1534px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 1534px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 1534px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 1534px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 1425px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 1428px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}

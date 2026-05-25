@@ -1,0 +1,49 @@
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.main-nav__link {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.55;
+  transition:
+    color 0.2s ease-in-out,
+    opacity 0.2s ease-in-out;
+}
+
+.site-header__logo,
+.not-found__home-link {
+  display: block;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.site-header__logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.main-nav__link:hover,
+.site-header__logo:hover,
+.not-found__home-link:hover {
+  opacity: 0.68;
+}
+
+.not-found__home-link {
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: center;
+}

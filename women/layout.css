@@ -1,0 +1,182 @@
+.women-page {
+  min-height: 1627px;
+  opacity: 0;
+}
+
+.women-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.women-canvas {
+  position: relative;
+  width: 1920px;
+  height: 1627px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.site-header,
+.women-info,
+.site-footer {
+  display: contents;
+}
+
+.decor,
+.site-header__logo,
+.main-nav__link,
+.women-info__figure,
+.women-info__title-image,
+.women-info__text,
+.women-button,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.decor--top-line {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 12px;
+}
+
+.decor--left {
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 119px;
+}
+
+.decor--right {
+  top: 0;
+  left: 1720px;
+  width: 200px;
+  height: 118px;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.women-info__title-image {
+  top: 160px;
+  left: 649px;
+  width: 622px;
+  height: 147px;
+}
+
+.women-info__text {
+  top: 338px;
+  left: 463px;
+  width: 993px;
+  margin: 0;
+}
+
+.women-info__figure {
+  top: 402px;
+  left: 285px;
+  width: 1350px;
+  height: 550px;
+}
+
+.women-button--general {
+  top: 950px;
+  left: 890px;
+  width: 140px;
+}
+
+.site-footer__panel {
+  top: 1068px;
+  left: -1px;
+  width: 1921px;
+  height: 559px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 1132px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 1113px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 1534px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 1534px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 1534px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 1534px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 1534px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 1425px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 1428px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}

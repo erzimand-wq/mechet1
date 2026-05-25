@@ -1,0 +1,357 @@
+.history-page {
+  min-height: 4800px;
+  opacity: 0;
+}
+
+.history-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.history-canvas {
+  position: relative;
+  width: 1920px;
+  height: 4800px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.site-header,
+.history-hero,
+.timeline,
+.history-links,
+.site-footer {
+  display: contents;
+}
+
+.decor,
+.site-header__logo,
+.main-nav__link,
+.history-hero__title-image,
+.history-hero__image,
+.timeline__line,
+.timeline-event__dot,
+.timeline-event__year,
+.timeline-event__text,
+.timeline-event__image,
+.history-button,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.decor--top-line {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 12px;
+}
+
+.decor--left {
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 119px;
+}
+
+.decor--right {
+  top: 0;
+  left: 1720px;
+  width: 200px;
+  height: 118px;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.history-hero__title-image {
+  top: 190px;
+  left: 649px;
+  width: 622px;
+  height: 107px;
+}
+
+.history-hero__image {
+  top: 400px;
+  left: 690px;
+  width: 391px;
+  height: 220px;
+}
+
+.timeline__line {
+  top: 497px;
+  left: 950px;
+  width: 20px;
+  height: 3329px;
+}
+
+.timeline-event__dot {
+  left: 940px;
+  width: 40px;
+  height: 40px;
+}
+
+.timeline-event__dot--1881 { top: 845px; }
+.timeline-event__dot--1906 { top: 1014px; }
+.timeline-event__dot--1907 { top: 1491px; }
+.timeline-event__dot--1909 { top: 1660px; }
+.timeline-event__dot--1913 { top: 2128px; }
+.timeline-event__dot--1920 { top: 2297px; }
+.timeline-event__dot--1939 { top: 2774px; }
+.timeline-event__dot--1949 { top: 2943px; }
+.timeline-event__dot--1956 { top: 3419px; }
+.timeline-event__dot--2003 { top: 3588px; }
+
+.timeline-event__image--1881 {
+  top: 845px;
+  left: 1137px;
+  width: 630px;
+  height: 442px;
+}
+
+.timeline-event__image--1907 {
+  top: 1491px;
+  left: 140px;
+  width: 630px;
+  height: 433px;
+}
+
+.timeline-event__image--1913 {
+  top: 2128px;
+  left: 1137px;
+  width: 630px;
+  height: 443px;
+}
+
+.timeline-event__image--1939 {
+  top: 2774px;
+  left: 140px;
+  width: 630px;
+  height: 439px;
+}
+
+.timeline-event__image--1956 {
+  top: 3419px;
+  left: 1137px;
+  width: 630px;
+  height: 428px;
+}
+
+.timeline-event__year--1881 {
+  top: 845px;
+  left: 140px;
+}
+
+.timeline-event__text--1881 {
+  top: 904px;
+  left: 140px;
+  width: 659px;
+}
+
+.timeline-event__year--1906 {
+  top: 1014px;
+  left: 140px;
+}
+
+.timeline-event__text--1906 {
+  top: 1072px;
+  left: 140px;
+  width: 666px;
+}
+
+.timeline-event__year--1907 {
+  top: 1491px;
+  left: 1112px;
+}
+
+.timeline-event__text--1907 {
+  top: 1550px;
+  left: 1112px;
+  width: 659px;
+}
+
+.timeline-event__year--1909 {
+  top: 1659px;
+  left: 1112px;
+}
+
+.timeline-event__text--1909 {
+  top: 1718px;
+  left: 1112px;
+  width: 606px;
+}
+
+.timeline-event__year--1913 {
+  top: 2128px;
+  left: 140px;
+}
+
+.timeline-event__text--1913 {
+  top: 2187px;
+  left: 140px;
+  width: 627px;
+}
+
+.timeline-event__year--1920 {
+  top: 2297px;
+  left: 140px;
+}
+
+.timeline-event__text--1920 {
+  top: 2355px;
+  left: 140px;
+  width: 617px;
+}
+
+.timeline-event__year--1939 {
+  top: 2774px;
+  left: 1112px;
+}
+
+.timeline-event__text--1939 {
+  top: 2833px;
+  left: 1112px;
+  width: 643px;
+}
+
+.timeline-event__year--1949 {
+  top: 2950px;
+  left: 1112px;
+}
+
+.timeline-event__text--1949 {
+  top: 3009px;
+  left: 1112px;
+  width: 606px;
+}
+
+.timeline-event__year--1956 {
+  top: 3419px;
+  left: 140px;
+}
+
+.timeline-event__text--1956 {
+  top: 3478px;
+  left: 140px;
+  width: 663px;
+}
+
+.timeline-event__year--2003 {
+  top: 3595px;
+  left: 140px;
+}
+
+.timeline-event__text--2003 {
+  top: 3653px;
+  left: 140px;
+  width: 617px;
+}
+
+.history-button--exterior {
+  top: 3869px;
+  left: 140px;
+  width: 192px;
+}
+
+.history-button--interior {
+  top: 3950px;
+  left: 140px;
+  width: 185px;
+}
+
+.site-footer__panel {
+  top: 4241px;
+  left: -1px;
+  width: 1921px;
+  height: 559px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 4305px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 4286px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  border-radius: 16px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 4707px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 4707px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 4707px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 4707px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 4707px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 4598px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 4601px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}

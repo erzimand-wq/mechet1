@@ -1,0 +1,272 @@
+.obryad-page {
+  min-height: 3125px;
+  opacity: 0;
+}
+
+.obryad-page.is-visible {
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.obryad-canvas {
+  position: relative;
+  width: 1920px;
+  height: 3125px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--page-bg);
+}
+
+.site-header,
+.nikah,
+.naming,
+.site-footer {
+  display: contents;
+}
+
+.decor,
+.site-header__logo,
+.main-nav__link,
+.nikah__title-image,
+.nikah__graphic,
+.section-heading,
+.nikah__intro,
+.requirements__item,
+.nikah__requirement,
+.nikah__figure,
+.nikah__wave,
+.naming__text,
+.name-button,
+.naming__graphic,
+.site-footer__panel,
+.site-footer__ornament,
+.site-footer__placeholder,
+.footer-nav__link,
+.social-link {
+  position: absolute;
+  z-index: 3;
+}
+
+.decor--line {
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 12px;
+}
+
+.decor--left {
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 119px;
+}
+
+.decor--right {
+  top: 0;
+  left: 1720px;
+  width: 200px;
+  height: 118px;
+}
+
+.site-header__logo {
+  top: 17px;
+  left: 900px;
+  width: 112px;
+  height: 157px;
+}
+
+.main-nav__link--history {
+  top: 40px;
+  left: 380px;
+}
+
+.main-nav__link--rites {
+  top: 40px;
+  left: 555px;
+}
+
+.main-nav__link--exterior {
+  top: 40px;
+  left: 726px;
+}
+
+.main-nav__link--interior {
+  top: 40px;
+  left: 1112px;
+}
+
+.main-nav__link--tourists {
+  top: 40px;
+  left: 1435px;
+}
+
+.nikah__title-image {
+  top: 180px;
+  left: 0;
+  width: 790px;
+  height: 138px;
+}
+
+.nikah__graphic {
+  top: 245px;
+  left: 630px;
+  width: 1290px;
+  height: 951px;
+}
+
+.nikah__heading {
+  top: 338px;
+  left: 140px;
+}
+
+.nikah__intro {
+  top: 400px;
+  left: 140px;
+  width: 808px;
+}
+
+.requirements__item--one {
+  top: 475px;
+  left: 140px;
+  width: 80px;
+  height: 78px;
+}
+
+.requirements__item--two {
+  top: 475px;
+  left: 235px;
+  width: 84px;
+  height: 94px;
+}
+
+.requirements__item--three {
+  top: 475px;
+  left: 334px;
+  width: 80px;
+  height: 78px;
+}
+
+.requirements__item--four {
+  top: 465px;
+  left: 429px;
+  width: 97px;
+  height: 97px;
+}
+
+.requirements__item--five {
+  top: 475px;
+  left: 541px;
+  width: 92px;
+  height: 91px;
+}
+
+.nikah__requirement {
+  top: 573px;
+  left: 140px;
+}
+
+.nikah__figure {
+  top: 643px;
+  left: 0;
+  width: 973px;
+  height: 1163px;
+}
+
+.naming__heading {
+  top: 1332px;
+  left: 950px;
+}
+
+.naming__text {
+  top: 1424px;
+  left: 950px;
+  width: 745px;
+}
+
+.name-button--male {
+  top: 1570px;
+  left: 950px;
+}
+
+.name-button--female {
+  top: 1651px;
+  left: 950px;
+}
+
+.naming__graphic {
+  top: 1636px;
+  left: 875px;
+  width: 1045px;
+  height: 683px;
+}
+
+.nikah__wave {
+  top: 1864px;
+  left: 0;
+  width: 970px;
+  height: 416px;
+  z-index: 2;
+}
+
+.site-footer__panel {
+  top: 2485px;
+  left: -1px;
+  width: 1921px;
+  height: 640px;
+  background: var(--deep-blue);
+}
+
+.site-footer__ornament {
+  top: 2549px;
+  left: 144px;
+  width: 1776px;
+  height: 440px;
+}
+
+.site-footer__placeholder {
+  top: 2530px;
+  left: 144px;
+  width: 500px;
+  height: 320px;
+  border-radius: 16px;
+  background: var(--footer-placeholder);
+}
+
+.footer-nav__link--history {
+  top: 2951px;
+  left: 872px;
+}
+
+.footer-nav__link--rites {
+  top: 2951px;
+  left: 1062px;
+}
+
+.footer-nav__link--exterior {
+  top: 2951px;
+  left: 1248px;
+}
+
+.footer-nav__link--interior {
+  top: 2951px;
+  left: 1456px;
+}
+
+.footer-nav__link--tourists {
+  top: 2951px;
+  left: 1657px;
+}
+
+.social-link--vk {
+  top: 2842px;
+  left: 1577px;
+  width: 65px;
+  height: 63px;
+}
+
+.social-link--telegram {
+  top: 2845px;
+  left: 1682px;
+  width: 98px;
+  height: 58px;
+}
